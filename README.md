@@ -46,11 +46,6 @@
             I enjoy building useful software, working with APIs, and learning how systems work behind the scenes.
             My interests include fullstack developement, working with graphic tools, exploring many possibilities
         </p>
-        <p>
-            I contribute to <a href="https://github.com/klepacek/OpenBakalari">OpenBakalari</a>, where I've worked on API error handling,
-            automated endpoint tests, and continuous integration. I'm currently studying Cisco IT Essentials, ECDL,
-            and Google AI Fundamentals, and I'm always happy to talk about JavaScript, Node.js, Python, and open source.
-        </p>
     </div>
 </div>
 

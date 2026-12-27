@@ -1,51 +1,58 @@
-<h1 align="center">Hi, I'm Vojtěch Klepáček! 👋 </h1>
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=klepacek.klepacek&left_color=%237c3aed&right_color=%2308051b" alt="Visitors" />
-
-<h3 align="center">:hammer_and_wrench: Languages and Tools</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
+  <img alt="Vojtěch Klepáček — Full-Stack Developer" src="./assets/header-dark.svg" width="100%" />
+</picture>
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,ts,py,cs,swift,html,css,nodejs,git,supabase" alt="Skills and tools"/>
+  <a href="https://typer.codes">
+    <img src="https://img.shields.io/badge/typer.codes-e2b714?style=flat-square&labelColor=0d1117" alt="typer.codes" />
+  </a>
+  <a href="https://www.linkedin.com/in/vojt%C4%9Bch-klep%C3%A1%C4%8Dek-495a78430/">
+    <img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square" alt="LinkedIn" />
+  </a>
+  <a href="https://discord.gg/tvscv9AXXz">
+    <img src="https://img.shields.io/badge/Discord-161b22?style=flat-square" alt="Discord" />
+  </a>
+  <a href="mailto:vojtechklep@gmail.com">
+    <img src="https://img.shields.io/badge/Email-161b22?style=flat-square" alt="Email" />
   </a>
 </p>
 
-![GitHub Snake](https://raw.githubusercontent.com/klepacek/klepacek/refs/heads/output/github-snake-dark.svg)
+<br />
 
-<div style="display: flex; justify-content: space-between; align-items: flex-start; margin-top: 20px;">
-    <div style="flex: 1; max-width: 45%;">
-        <img align="left" width="50%" alt="Vojtěch's GitHub metrics" src="https://raw.githubusercontent.com/klepacek/klepacek/main/github-metrics.svg">
-    </div>
+IT student at **SOŠ strojní a elektrotechnická Velešín** in the Czech Republic. I build fast, minimalist web software and enjoy digging into how systems work under the hood — from edge compute and databases to polished UI details. Currently focused on **[typer.codes](https://typer.codes)**. I speak Czech, English, and German.
 
-  <div style="flex: 1; max-width: 45%; text-align: left; margin-left: 20px;">
-        <h3>🌐 Let's Connect and Grow Together!</h3>
-        <p>
-            <a href="https://www.linkedin.com/in/vojt%C4%9Bch-klep%C3%A1%C4%8Dek-495a78430/">
-                <img src="https://raw.githubusercontent.com/CLorant/readme-social-icons/main/large/filled/linkedin.svg" alt="LinkedIn">
-            </a>
-            <a href="https://github.com/klepacek">
-                <img src="https://raw.githubusercontent.com/CLorant/readme-social-icons/main/large/filled/github.svg" alt="GitHub">
-            </a>
-        </p>
+### Featured Projects
 
-  <h3>🛠️ Projects</h3>
-        <p>
-            <a href="https://fitnesskremze.cz"><b>Fitness Křemže</b></a>; A website for my local fitness center with a full-on administration panel to
-          ease access for the administrators. 
-        </p>
+| Project | Description |
+| :--- | :--- |
+| **[typer.codes](https://typer.codes)** · [source](https://github.com/klepacek/typercodes) | Minimalist coding typing platform across 28 programming languages with procedural & live GitHub code, Syntax DNA weakness drills, 1v1 live races, and Discord role sync.<br />`Next.js` `TypeScript` `Tailwind CSS` `Cloudflare Workers & D1` |
+| **[Fitness Křemže](https://fitnesskremze.cz)** | Production website for a local fitness center with a custom admin dashboard for managing content and day-to-day operations.<br />`Full-Stack Web` `Admin Panel` |
 
-  <h3>✨ Fun Facts</h3>
-        <ul>
-            <li>I was born on April Fools' Day!</li>
-            <li>I enjoy building useful software and exploring how systems work behind the scenes.</li>
-            <li>I speak Czech, English, and German.</li>
-        </ul>
+### Stack & Tools
 
-  <h3>🧑‍💻 About Me</h3>
-        <p>
-            I'm an Information Technology student at <b>SOŠ strojní a elektrotechnická Velešín</b> in the Czech Republic.
-            I enjoy building useful software, working with APIs, and learning how systems work behind the scenes.
-            My interests include fullstack developement, working with graphic tools, exploring many possibilities
-        </p>
-    </div>
-</div>
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | TypeScript · JavaScript · Python · C# · Swift · SQL · HTML/CSS |
+| **Frontend** | Next.js · React · Tailwind CSS |
+| **Backend & Edge** | Node.js · Cloudflare Workers & D1 · Supabase |
+| **Tools** | Git · GitHub Actions |
 
+### Contribution Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/klepacek/klepacek/refs/heads/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/klepacek/klepacek/refs/heads/output/github-snake.svg" />
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/klepacek/klepacek/refs/heads/output/github-snake-dark.svg" width="100%" />
+</picture>
+
+<br />
+
+<details>
+  <summary><b>GitHub Metrics</b></summary>
+  <br />
+  <p align="center">
+    <img src="https://raw.githubusercontent.com/klepacek/klepacek/main/github-metrics.svg" alt="Vojtěch Klepáček GitHub metrics" width="600" />
+  </p>
+</details>

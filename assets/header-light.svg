@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Vojtěch Klepáček — Full-Stack Developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="kecap">
   <defs>
     <pattern id="dotsLight" width="24" height="24" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1.1" fill="#afb8c1" opacity="0.55" />
     </pattern>
     <linearGradient id="accentGlowLight" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#b87a00" />
-      <stop offset="100%" stop-color="#b87a00" stop-opacity="0" />
+      <stop offset="0%" stop-color="#c85e30" />
+      <stop offset="100%" stop-color="#c85e30" stop-opacity="0" />
     </linearGradient>
     <linearGradient id="dotsMaskGradLight" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#000000" stop-opacity="0" />
@@ -17,42 +17,30 @@
     </mask>
   </defs>
 
-  <!-- Outer card -->
   <rect x="1" y="1" width="1198" height="238" rx="16" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5" />
-
-  <!-- Faint minimalist dot grid on the right -->
   <rect x="520" y="16" width="664" height="208" rx="12" fill="url(#dotsLight)" mask="url(#dotsMaskLight)" />
-
-  <!-- Top accent line -->
   <rect x="48" y="42" width="110" height="2.5" rx="1.25" fill="url(#accentGlowLight)" />
 
-  <!-- Left monogram badge -->
   <g transform="translate(48, 66)">
-    <rect x="0" y="0" width="46" height="32" rx="8" fill="#ffffff" stroke="#b87a00" stroke-width="1.5" />
-    <text x="23" y="21" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" fill="#b87a00">{v.k}</text>
-    <text x="58" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500" fill="#59636e">~/klepacek</text>
+    <rect x="0" y="0" width="46" height="32" rx="8" fill="#ffffff" stroke="#c85e30" stroke-width="1.5" />
+    <text x="23" y="21" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700" fill="#c85e30">{k}</text>
+    <text x="58" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500" fill="#59636e">~/kecap</text>
   </g>
 
-  <!-- Main heading -->
-  <text x="48" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.8" fill="#1f2328">Vojtěch Klepáček</text>
+  <text x="48" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-0.8" fill="#1f2328">kecap</text>
+  <text x="48" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="400" fill="#59636e">Web Developer  ·  IT Student  ·  Czechia</text>
 
-  <!-- Subtitle -->
-  <text x="48" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="400" fill="#59636e">Full-Stack Developer  ·  IT Student @ SOŠSE Velešín  ·  Czech Republic</text>
-
-  <!-- Subtle right-aligned code card -->
   <g transform="translate(756, 36)">
     <rect x="0" y="0" width="396" height="168" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1" />
-    <!-- Window dots -->
     <circle cx="20" cy="19" r="4" fill="#d0d7de" />
     <circle cx="34" cy="19" r="4" fill="#d0d7de" />
     <circle cx="48" cy="19" r="4" fill="#d0d7de" />
-    <text x="376" y="23" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#656d76">builder.ts</text>
+    <text x="376" y="23" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#656d76">kecap.ts</text>
     <line x1="0" y1="36" x2="396" y2="36" stroke="#eaeef2" stroke-width="1" />
 
-    <!-- Code lines -->
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
       <text x="20" y="64">
-        <tspan fill="#9e6a03">const</tspan>
+        <tspan fill="#c85e30">const</tspan>
         <tspan fill="#1f2328"> builder </tspan>
         <tspan fill="#59636e">=</tspan>
         <tspan fill="#1f2328"> {</tspan>
@@ -60,7 +48,7 @@
       <text x="38" y="86">
         <tspan fill="#0550ae">handle</tspan>
         <tspan fill="#59636e">:</tspan>
-        <tspan fill="#0a3069"> "klepacek"</tspan>
+        <tspan fill="#0a3069"> "kecap"</tspan>
         <tspan fill="#59636e">,</tspan>
       </text>
       <text x="38" y="108">
